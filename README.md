@@ -1,26 +1,18 @@
-<!-- V21 BANNER -->
+![V21 Developer Banner](assets/v21-banner.png)
 
-<p align="center">
-&#x20; <img src="assets/v21-banner.png" width="100%" alt="V21 Developer Banner"/>
-</p>
+# Hey, I'm Veer 👋
 
-<h1 align="center">Hey, I'm Veer 👋</h1>
+### CSE-AI Student | Developer | Tech Enthusiast
 
-<h3 align="center">CSE-AI Student | Developer | Tech Enthusiast</h3>
+**BUILD • LEARN • CREATE**
 
-<p align="center">   \<b>BUILD • LEARN • CREATE</b> </p>
-
-<p align="center">
-&#x20; Turning ideas into projects, one line of code at a time.
-</p>
+Turning ideas into projects, one line of code at a time.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
+## 📊 Contribution Activity
 
-<h2 align="center">📊 Contribution Activity\</h2>
-
-<p align="center">   <img src="[https://github-readme-activity-graph.vercel.app/graph?username=veer021&theme=react-dark&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=veer021\&theme=react-dark\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Graph"/> </p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=veer021&theme=react-dark&hide_border=true&area=true)
 
 ---
 
@@ -34,18 +26,28 @@
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-<p>  <img src="[https://skillicons.dev/icons?i=cpp,java,python,kotlin](https://skillicons.dev/icons?i=cpp,java,python,kotlin)" alt="Programming Languages"/> </p>
+**Programming Languages**
 
-### Tools & Technologies
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-<p>   <img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,arduino](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,arduino)" alt="Developer Tools"/> </p>
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+---
 
 ## 💻 Featured Projects
 
 ### 🥁 V21 Pad
 
-An Android-based electronic percussion pad project focused on instrument control, sound playback and custom drum kits.
+An Android-based electronic percussion pad with instrument control, sound playback and custom drum kits.
 
 ### 🖱️ Air Mouse
 
@@ -59,13 +61,19 @@ A collaborative software development project focused on hotel management workflo
 
 Learning and practising Data Structures and Algorithms using C++.
 
+---
+
 ## 📈 GitHub Statistics
 
-<p align="center">   <img height="180" src="[https://github-readme-stats.vercel.app/api?username=veer021&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=veer021\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>   <img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=veer021&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=veer021\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> </p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veer021&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veer021&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 🔥 Contribution Streak
 
-<p align="center">   <img src="[https://streak-stats.demolab.com?user=veer021&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veer021\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> </p>
+![GitHub Streak](https://streak-stats.demolab.com?user=veer021&theme=tokyonight&hide_border=true)
+
+---
 
 ## 🎯 Currently Focusing On
 
@@ -77,16 +85,12 @@ Learning and practising Data Structures and Algorithms using C++.
 
 ## 🤝 Connect With Me
 
-<p>   <a href="[https://github.com/veer021](https://github.com/veer021)">     <img src="[https://img.shields.io/badge/GitHub-veer021-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-veer021-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   </a> </p>
+[![GitHub](https://img.shields.io/badge/GitHub-veer021-181717?style=for-the-badge&logo=github)](https://github.com/veer021)
 
 ---
 
-<h3 align="center">⚡ BUILD. LEARN. CREATE. REPEAT.\</h3>
+### ⚡ BUILD. LEARN. CREATE. REPEAT.
 
-<p align="center">
-&#x20; <b>V21 — Turning Ideas Into Reality.</b>
-</p>
+**V21 — Turning Ideas Into Reality.**
 
-<p align="center">
-&#x20; <img src="[https://komarev.com/ghpvc/?username=veer021&label=Profile%20Views&color=00c8ff&style=flat](https://komarev.com/ghpvc/?username=veer021\&label=Profile%20Views\&color=00c8ff\&style=flat)" alt="Profile Views"/>
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=veer021&label=Profile%20Views&color=00c8ff&style=flat)
