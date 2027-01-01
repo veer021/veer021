@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/v21-banner.png" width="100%" alt="V21 Developer Banner">
+</p>
 # Hey, I'm Veer 👋
 
 ### CSE-AI Student | Developer | Tech Enthusiast
