@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hey, I'm Veer 👋
 
-<!--
-**veer021/veer021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE-AI Student | Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+**Building ideas into reality. One project at a time.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech student specializing in Computer Science & Engineering (AI).
+- 💻 Interested in software development, problem solving and technology.
+- 🌱 Currently learning Java, Data Structures & Algorithms and Git/GitHub.
+- 🔧 Building practical projects and exploring new technologies.
+- ⚡ Personal identity: **V21**
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+- C++
+- Java
+- Python
+- Kotlin
+
+**Tools & Platforms**
+
+- Git & GitHub
+- Visual Studio Code
+- Android Studio
+- Arduino IDE
+
+## 💡 Featured Projects
+
+### V21 Pad
+An Android-based electronic percussion pad project.
+
+### Air Mouse
+An ESP32 and MPU6050-based motion-controlled Bluetooth mouse.
+
+### DSA Practice
+Data Structures and Algorithms practice using C++.
+
+### Hotel Management System
+A collaborative software development project.
+
+## 📚 Currently Learning
+
+- Java Programming
+- Data Structures & Algorithms
+- Git and GitHub
+- Software Development Practices
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=veer021&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veer021&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🎯 My Philosophy
+
+**BUILD. LEARN. CREATE. REPEAT.**
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**V21 — Turning ideas into projects.**
