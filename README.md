@@ -1,7 +1,7 @@
 <!-- V21 BANNER -->
 
 <p align="center">
-&#x20; \<img src="assets/v21-banner.png" width="100%" alt="V21 Developer Banner"/>
+&#x20; <img src="assets/v21-banner.png" width="100%" alt="V21 Developer Banner"/>
 </p>
 
 <h1 align="center">Hey, I'm Veer 👋</h1>
